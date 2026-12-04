@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<!--
+  TAYLOR — OPTIONS PAGE (draft, built Dec 1, 2026 at Alex's direction — NOT sent/published yet)
+  PayPal: replace the three href="#" buttons with Alex's custom PayPal links:
+    1) Plan — $150            2) Done-For-You Retainer — $62.50/wk        3) Software Retainer — $62.50/wk
+  The "in arrears" options have NO button on purpose — a percentage can't be a fixed link.
+  Those settle weekly from her tracking summary.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Your Options — Savvy Kitty Queen × Mack Porter</title>
+<style>
+  :root{
+    --plum:#2b1830; --plum2:#3d2344; --gold:#d4af37; --gold-soft:#f3e5bb;
+    --cream:#faf6ef; --ink:#2a2430; --muted:#6f6472; --card:#ffffff; --line:#e7ddcb;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; background:var(--cream); color:var(--ink); line-height:1.55;}
+  .wrap{max-width:760px; margin:0 auto; padding:0 18px 56px;}
+  header{background:linear-gradient(160deg,var(--plum),var(--plum2)); color:var(--cream);
+    padding:44px 24px 36px; text-align:center; border-bottom:4px solid var(--gold);}
+  header .brand{letter-spacing:.28em; font-size:.72rem; text-transform:uppercase; color:var(--gold-soft);}
+  header h1{font-size:2.1rem; font-weight:normal; margin:12px 0 8px;}
+  header p{color:#e9dfd2; font-size:.98rem; max-width:520px; margin:0 auto;}
+  .goal{background:#fff; border:1px solid var(--line); border-radius:12px; margin:-22px auto 26px;
+    padding:16px 20px; max-width:640px; text-align:center; box-shadow:0 4px 18px rgba(43,24,48,.08); position:relative;}
+  .goal strong{color:var(--plum);}
+  .goal .arrow{color:var(--gold); font-weight:bold; padding:0 6px;}
+  h2.section{font-size:1.05rem; letter-spacing:.14em; text-transform:uppercase; color:var(--plum);
+    text-align:center; margin:30px 0 16px;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:24px 24px 20px;
+    margin-bottom:16px; box-shadow:0 3px 12px rgba(43,24,48,.05);}
+  .card.featured{border:2px solid var(--gold);}
+  .tag{display:inline-block; font-size:.68rem; letter-spacing:.18em; text-transform:uppercase;
+    background:var(--plum); color:var(--gold-soft); border-radius:20px; padding:4px 12px; margin-bottom:10px;}
+  .tag.gold{background:var(--gold); color:var(--plum);}
+  .card h3{font-size:1.3rem; font-weight:normal; color:var(--plum); margin-bottom:2px;}
+  .price{font-size:1.55rem; color:var(--plum); margin:6px 0 10px;}
+  .price small{font-size:.85rem; color:var(--muted);}
+  .card ul{list-style:none; margin:0 0 14px;}
+  .card li{padding:4px 0 4px 22px; position:relative; font-size:.96rem;}
+  .card li::before{content:"✦"; position:absolute; left:0; color:var(--gold); font-size:.8rem; top:6px;}
+  .btn{display:block; text-align:center; background:var(--plum); color:#fff; text-decoration:none;
+    padding:13px 18px; border-radius:10px; font-size:1rem; letter-spacing:.02em;}
+  .btn:hover{background:var(--plum2);}
+  .btn.goldbtn{background:var(--gold); color:var(--plum); font-weight:bold;}
+  .nolink{background:#f6efe0; border:1px dashed var(--gold); border-radius:10px; padding:11px 14px;
+    text-align:center; font-size:.92rem; color:var(--plum);}
+  .rates{border:1px solid var(--line); border-radius:10px; overflow:hidden; margin-bottom:14px;}
+  .rate{display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; padding:10px 14px; background:#fff;}
+  .rate:nth-child(even){background:#faf5ea;}
+  .rate + .rate{border-top:1px solid var(--line);}
+  .rate .term{font-weight:bold; color:var(--plum); min-width:64px;}
+  .rate .was{color:var(--muted);}
+  .rate .now{font-size:1.15rem; color:var(--plum);}
+  .rate .band{margin-left:auto; font-size:.86rem; color:var(--muted); text-align:right;}
+  .switch{background:var(--plum); color:var(--cream); border-radius:14px; padding:22px 24px; text-align:center; margin:26px 0 6px;}
+  .switch h3{color:var(--gold-soft); font-weight:normal; font-size:1.2rem; margin-bottom:6px;}
+  .switch p{font-size:.95rem; color:#e9dfd2;}
+  .steps{display:grid; gap:12px;}
+  @media(min-width:620px){ .steps{grid-template-columns:1fr 1fr 1fr;} }
+  .step{background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; text-align:center;}
+  .step .num{font-size:1.5rem; color:var(--gold); display:block; margin-bottom:4px;}
+  .step p{font-size:.92rem;}
+  footer{text-align:center; color:var(--muted); font-size:.82rem; margin-top:34px; padding:0 12px;}
+  footer .fine{margin-top:8px; font-size:.76rem;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">Savvy Kitty Queen × Mack Porter</div>
+  <h1>Your Options, Taylor</h1>
+  <p>Four simple ways to run your business — pick the one that fits where you are right now. You can switch anytime.</p>
+</header>
+
+<div class="wrap">
+
+  <div class="goal">
+    Where you are: <strong>$1,000–$3,000/mo</strong> <span class="arrow">→</span> Your target: <strong>$500/day</strong><br>
+    <span style="color:var(--muted); font-size:.9rem;">Every option below includes weekly tracking toward that target.</span><br>
+    <span style="font-size:.95rem;"><strong>The Plan builds it. The retainer or post-pay runs it. The software keeps it running.</strong></span>
+  </div>
+
+  <h2 class="section">Start Here</h2>
+
+  <div class="card featured">
+    <span class="tag gold">The Foundation</span>
+    <h3>1 · The Plan</h3>
+    <div class="price"><s style="color:var(--muted); font-size:1.05rem;">$250</s> $150 <small>one time — your quoted pilot price</small></div>
+    <ul>
+      <li>Your full custom plan, built from your intake — your platforms, your market, your next 90 days</li>
+      <li>The complete playbook set + Kitty Scripts included</li>
+      <li><strong>Your first month of Mack Porter is included</strong> — tracking set up and running from day one</li>
+      <li>After 30 days, keep the software on its own (Option 4) or step up to done-for-you</li>
+    </ul>
+    <a class="btn goldbtn" href="#">Pay with PayPal — Plan, $150</a>
+  </div>
+
+  <h2 class="section">Done-For-You — Mack Porter Runs Your Front Office</h2>
+
+  <div class="card">
+    <span class="tag">Pilot Pricing</span>
+    <h3>2 · Retainer — Paid Up Front</h3>
+    <p style="font-size:.96rem; margin-bottom:12px;">Your messages, booking, and screening handled for you, in your voice. The fee is <strong>10% of your gross — but only in periods where you grow.</strong> Your baseline is $50 a day ($250 a week, $1,000 a month). Beat it and the fee is 10% of your gross, capped; don't beat it and the fee is <strong>$0</strong>. No growth, no fee — every period. The retainer is paid up front and counts toward the fee (never on top of it); in a no-growth period it simply credits forward. Pick your term:</p>
+    <div class="rates">
+      <div class="rate"><span class="term">90 days</span><span class="was"><s>$375</s></span><span class="now">$187.50</span><span class="band">baseline $3,000 · fee cap <strong>$750</strong></span></div>
+      <div class="rate"><span class="term">Monthly</span><span class="was"><s>$250</s></span><span class="now">$125</span><span class="band">baseline $1,000 · fee cap <strong>$375</strong></span></div>
+      <div class="rate"><span class="term">Weekly</span><span class="was"><s>$125</s></span><span class="now">$62.50</span><span class="band">baseline $250 · fee cap <strong>$125</strong></span></div>
+    </div>
+    <ul>
+      <li>A $200 week: fee <strong>$0</strong> — your retainer credits to next week. A $500 week: fee $50. A $1,250 week: fee $125, the cap</li>
+      <li>Past the cap, everything above it is yours — the fee stops there</li>
+      <li>Weekly summary: what you made, what the fee was, where you stand</li>
+    </ul>
+    <a class="btn" href="#">Pay with PayPal — Retainer, $62.50/wk</a>
+  </div>
+
+  <div class="card">
+    <span class="tag">Pilot Pricing</span>
+    <h3>3 · In Arrears — Nothing Up Front</h3>
+    <div class="price">20% <small>of gross above $50/day — your first $50 every day is fee-free, capped at $250/week</small></div>
+    <ul>
+      <li>The same done-for-you service, with nothing paid in advance</li>
+      <li>Your baseline is $50 a day — from your own $1,000-a-month starting point. A $25 day costs you $0 in fees; a $75 day, $5; a $500 day, $90</li>
+      <li>Your fee comes only out of what you made above the baseline — settled from your weekly summary</li>
+      <li>Even in your biggest weeks the fee never passes <strong>$250 in a week</strong>, no matter what</li>
+      <li>Best while you're growing; the retainer wins once you're past about $500 a week</li>
+    </ul>
+    <div class="nolink">No payment link needed — this one settles weekly from your numbers.</div>
+  </div>
+
+  <h2 class="section">Software Only — From Month 2</h2>
+
+  <div class="card">
+    <span class="tag">Mack Porter, Self-Serve</span>
+    <h3>4 · The Software, Without Alex</h3>
+    <div class="price">5% <small>of gross — always 5%, that's the whole pricing</small></div>
+    <ul>
+      <li>The tracking, tools, and weekly reports keep running — you run your own front office</li>
+      <li>Prepaid: <strong>$62.50/week</strong>, banded $62.50–$125 (good to $2,500/week in gross)</li>
+      <li>Or in arrears: still 5%, <strong>capped at $50/day</strong>, settled weekly</li>
+      <li>This is where your Plan's first 30 days land if you stay software-only</li>
+    </ul>
+    <a class="btn" href="#">Pay with PayPal — Software Retainer, $62.50/wk</a>
+  </div>
+
+  <div class="switch">
+    <h3>Switch Anytime</h3>
+    <p>Upgrade to done-for-you when you're busy. Drop to software-only when you want to run it yourself.<br>
+    Changes take effect at your next weekly cycle — no penalties, no lock-in, ever.</p>
+  </div>
+
+  <h2 class="section">How Your Tracking Works</h2>
+  <div class="steps">
+    <div class="step"><span class="num">1</span><p><strong>You send your deposits</strong><br>Cash App / bank exports or screenshots, once a week. Two minutes.</p></div>
+    <div class="step"><span class="num">2</span><p><strong>Mack Porter does the math</strong><br>Your gross and your fee, figured from your deposits by one standard formula.</p></div>
+    <div class="step"><span class="num">3</span><p><strong>You get one clear summary</strong><br>What you made, what the fee was, and your climb toward $500/day.</p></div>
+  </div>
+
+  <footer>
+    Pilot pricing prepared for Taylor · December 2026 · Savvy Kitty Queen × Mack Porter
+    <div class="fine">Fees are figured from deposits using the standard formula in your terms. Questions — just reply to your plan message.</div>
+  </footer>
+
+</div>
+</body>
+</html>
